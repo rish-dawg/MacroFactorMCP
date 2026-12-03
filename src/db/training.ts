@@ -1,4 +1,4 @@
-import { dateClause, round, safeParse } from "./utils";
+import { dateClause, round, safeParse } from "./utils.js";
 
 const KG_TO_LB = 2.20462;
 const lb = (kg: number | null | undefined) => (kg == null ? null : Math.round(kg * KG_TO_LB * 10) / 10);

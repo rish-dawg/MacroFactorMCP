@@ -1,7 +1,7 @@
 // Single Vercel Function that serves every path (vercel.json rewrites /(.*) here with ?__path=/$1).
 import { waitUntil } from "@vercel/functions";
-import { handle } from "../src/index";
-import { loadEnv, schemaReady } from "./env";
+import { handle } from "../src/index.js";
+import { loadEnv, schemaReady } from "./env.js";
 
 export const config = { maxDuration: 60 };
 

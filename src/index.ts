@@ -2,19 +2,19 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { z } from "zod";
 
-import * as db from "./db";
+import * as db from "./db/index.js";
 import {
   DEFAULT_SOURCE, buildFoodPayload, buildRecipePayload, foodItemShape, intendedTimeField, macroSummary,
   recipeChildShape, validateFoodPayload, type LogFoodArgs,
-} from "./nutrients";
-import { isNutrientKey, type MacroFactorFood, type Nutrients } from "./mf-schema";
+} from "./nutrients.js";
+import { isNutrientKey, type MacroFactorFood, type Nutrients } from "./mf-schema.js";
 import {
   getFoodDetail, getOFFProduct, headline, nutrientsFor, resolveAmount, searchOFF, searchUSDA,
   type FoodDetail, type FoodHit,
-} from "./foodsearch";
-import { OUT } from "./output-schemas";
-import { handleIngest } from "./ingest";
-import { importExport } from "./importer";
+} from "./foodsearch.js";
+import { OUT } from "./output-schemas.js";
+import { handleIngest } from "./ingest.js";
+import { importExport } from "./importer.js";
 
 export interface Env {
   DB: D1Database;

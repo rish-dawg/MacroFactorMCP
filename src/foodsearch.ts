@@ -7,7 +7,7 @@
 import {
   HEADLINE_KEYS, NUTRIENT_UNITS, cleanNutrients, isNutrientKey, roundNutrient, scaleNutrients,
   type NutrientKey, type Nutrients, type Serving,
-} from "./mf-schema";
+} from "./mf-schema.js";
 
 export type FoodSource = "usda" | "off";
 

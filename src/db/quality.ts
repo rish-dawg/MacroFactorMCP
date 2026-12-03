@@ -1,5 +1,5 @@
 // Data-quality heuristics. Flags are advisory — values are never altered or deleted.
-import { MICRO_RDA } from "./analytics";
+import { MICRO_RDA } from "./analytics.js";
 
 const PROTEIN_FOOD = /\b(chicken|beef|steak|pork|lamb|fish|salmon|tuna|prawn|shrimp|egg|whey|protein|yoghurt|yogurt|turkey|mince|bacon|ham|kangaroo)\b/i;
 

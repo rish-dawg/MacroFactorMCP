@@ -10,10 +10,10 @@
 // Originally ran in a DO (not the outer Worker) so the parse isn't bound by the free-tier
 // 10ms-CPU limit on Worker fetch handlers.
 
-import { parseExport, parseFoodLogCsv, parseWorkoutLogCsv, csvHeader } from "./parse";
-import { TABLES } from "./ingest";
-import * as db from "./db";
-import type { Env } from "./index";
+import { parseExport, parseFoodLogCsv, parseWorkoutLogCsv, csvHeader } from "./parse.js";
+import { TABLES } from "./ingest.js";
+import * as db from "./db/index.js";
+import type { Env } from "./index.js";
 
 function json(obj: unknown, status = 200): Response {
   return new Response(JSON.stringify(obj), { status, headers: { "Content-Type": "application/json" } });

@@ -1,7 +1,7 @@
-import { todayLocal, extractTodaySummary, safeParse, ageFrom, round, pickNum, getUserTz } from "./utils";
-import { resolveTarget, targetPool } from "./nutrition";
-import { weekdayOf } from "./utils";
-import { NUTRIENT_KEYS, type NutrientKey } from "../mf-schema";
+import { todayLocal, extractTodaySummary, safeParse, ageFrom, round, pickNum, getUserTz } from "./utils.js";
+import { resolveTarget, targetPool } from "./nutrition.js";
+import { weekdayOf } from "./utils.js";
+import { NUTRIENT_KEYS, type NutrientKey } from "../mf-schema.js";
 
 // ---- Live "today" feed (MacroFactor Today-Summary shortcut → POST /today) ----
 

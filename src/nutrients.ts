@@ -9,7 +9,7 @@ import {
   BeverageSchema, DEFAULT_ICON, ICON_HINTS, MacroFactorFoodSchema, NUTRIENT_UNITS, NutrientsSchema,
   ServingSchema, cleanNutrients, isIcon, sumNutrients,
   type Icon, type MacroFactorFood, type Nutrients, type Serving,
-} from "./mf-schema";
+} from "./mf-schema.js";
 
 export { NUTRIENT_UNITS };
 

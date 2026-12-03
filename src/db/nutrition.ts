@@ -1,6 +1,6 @@
-import { dateClause, safeParse, round, ageFrom, todayLocal, weekdayOf, addDays, daysBetween, mean } from "./utils";
-import { foodItemFlags, dayMacroFlag, isImplausibleMicro } from "./quality";
-import { MICRO_RDA } from "./analytics";
+import { dateClause, safeParse, round, ageFrom, todayLocal, weekdayOf, addDays, daysBetween, mean } from "./utils.js";
+import { foodItemFlags, dayMacroFlag, isImplausibleMicro } from "./quality.js";
+import { MICRO_RDA } from "./analytics.js";
 
 export async function getDays(DB: D1Database, start?: string, end?: string) {
   const { where, params } = dateClause("date", start, end);

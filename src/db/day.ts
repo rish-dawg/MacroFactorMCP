@@ -1,7 +1,7 @@
 // One-call composite of a single date — nutrition, weight, and training in one response.
-import { round, weekdayOf } from "./utils";
-import { getDays, getFoodLog, resolveTarget } from "./nutrition";
-import { getWorkouts } from "./training";
+import { round, weekdayOf } from "./utils.js";
+import { getDays, getFoodLog, resolveTarget } from "./nutrition.js";
+import { getWorkouts } from "./training.js";
 
 export async function getDay(DB: D1Database, date: string) {
   const [days, food, workouts, targets] = await Promise.all([

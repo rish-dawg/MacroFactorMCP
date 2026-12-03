@@ -1,4 +1,4 @@
-import { safeParse, ageFrom } from "./utils";
+import { safeParse, ageFrom } from "./utils.js";
 
 export async function enqueueFood(DB: D1Database, payload: string, createdMs: number): Promise<number> {
   const r = await DB.prepare(`INSERT INTO pending_food (created, payload) VALUES (?, ?)`).bind(createdMs, payload).run();

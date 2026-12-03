@@ -1,4 +1,4 @@
-import { round } from "./utils";
+import { round } from "./utils.js";
 
 // ---- pr_achievement_notifier: Epley e1RM/heaviest/best-set vs stored baseline ----
 export interface NewPr {

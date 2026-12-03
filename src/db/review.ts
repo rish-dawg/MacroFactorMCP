@@ -1,7 +1,7 @@
-import { addDays, todayLocal } from "./utils";
-import { getWeeklySummary } from "./nutrition";
-import { getPrAlerts } from "./prs";
-import { getDayOfWeekPatterns } from "./analytics";
+import { addDays, todayLocal } from "./utils.js";
+import { getWeeklySummary } from "./nutrition.js";
+import { getPrAlerts } from "./prs.js";
+import { getDayOfWeekPatterns } from "./analytics.js";
 
 // One-call weekly review: the exact bundle a "Weekly review" playbook pulls
 // (weekly_summary + get_pr_alerts + day_of_week_patterns), guaranteed to share one end date

@@ -1,6 +1,6 @@
-import { dateClause, daysBetween, mean, round, todayLocal, addDays, safeParse, weekdayOf } from "./utils";
-import { resolveTarget } from "./nutrition";
-import { isImplausibleMicro } from "./quality";
+import { dateClause, daysBetween, mean, round, todayLocal, addDays, safeParse, weekdayOf } from "./utils.js";
+import { resolveTarget } from "./nutrition.js";
+import { isImplausibleMicro } from "./quality.js";
 
 // ---- reconcile_energy_balance: implied maintenance vs MF TDEE ----
 export async function reconcileEnergyBalance(DB: D1Database, start?: string, end?: string) {

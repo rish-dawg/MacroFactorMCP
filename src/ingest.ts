@@ -1,4 +1,4 @@
-import type { Env } from "./index";
+import type { Env } from "./index.js";
 
 // Columns allowed per table (also defines insert order). The local upload script
 // (scripts/ingest.mjs) sends rows keyed by these names.
