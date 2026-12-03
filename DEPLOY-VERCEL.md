@@ -20,7 +20,7 @@ All URLs in `ios-setup.md` that say `https://macrofactor-mcp.<you>.workers.dev` 
 ## 2. Database (Turso, free tier)
 1. In the Vercel project → **Storage** → Marketplace → **Turso** → create a database and connect it to the project.
    This adds `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` automatically.
-2. On your laptop, in the repo:
+2. Optional: the server applies `schema.sql` automatically on first request. To do it by hand instead, on your laptop:
    ```bash
    npm install --legacy-peer-deps
    npx vercel link

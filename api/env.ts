@@ -1,4 +1,7 @@
-import { getDb } from "../src/d1-libsql";
+import { getDb, ensureSchema } from "../src/d1-libsql";
+import { SCHEMA_SQL } from "../src/schema-sql";
+
+export const schemaReady = () => ensureSchema(SCHEMA_SQL);
 import type { Env } from "../src/index";
 
 export function loadEnv(): Env {

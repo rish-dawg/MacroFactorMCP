@@ -94,3 +94,19 @@ export function getDb(): D1Database {
   cached = new D1Database(createClient({ url, authToken }));
   return cached;
 }
+
+// Apply schema.sql once per function instance so a fresh Turso DB works without running db:init.
+let schemaReady: Promise<void> | null = null;
+export function ensureSchema(sql: string): Promise<void> {
+  if (!schemaReady) {
+    const url = process.env.TURSO_DATABASE_URL || process.env.DATABASE_URL;
+    if (!url) return Promise.resolve();
+    const authToken = process.env.TURSO_AUTH_TOKEN || process.env.DATABASE_AUTH_TOKEN;
+    const client = createClient({ url, authToken });
+    schemaReady = client.executeMultiple(sql).finally(() => client.close()).catch((e) => {
+      schemaReady = null;
+      throw e;
+    });
+  }
+  return schemaReady;
+}

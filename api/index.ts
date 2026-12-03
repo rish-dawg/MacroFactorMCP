@@ -1,7 +1,7 @@
 // Single Vercel Function that serves every path (vercel.json rewrites /(.*) here with ?__path=/$1).
 import { waitUntil } from "@vercel/functions";
 import { handle } from "../src/index";
-import { loadEnv } from "./env";
+import { loadEnv, schemaReady } from "./env";
 
 export const config = { maxDuration: 60 };
 
@@ -21,6 +21,7 @@ async function entry(request: Request): Promise<Response> {
     init.duplex = "half";
   }
   const req = new Request(url.toString(), init);
+  await schemaReady();
   return handle(req, loadEnv(), { waitUntil });
 }
 
