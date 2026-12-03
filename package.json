@@ -1,0 +1,31 @@
+{
+  "name": "macrofactor-mcp",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel deploy --prod",
+    "db:init": "node scripts/db-init.mjs",
+    "ingest": "node scripts/ingest.mjs",
+    "type-check": "tsc --noEmit",
+    "doc-drift": "node scripts/doc-drift.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@vercel/functions": "^3.12.1",
+    "xlsx": "^0.18.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  }
+}
